@@ -8,26 +8,26 @@ Spectrogram-IDS/
 │    |_.gitattributes
 │
 ├── CIC2017Dataset/
-│   ├── Kaggle Dataset Link
+│   ├── https://www.kaggle.com/datasets/kanushanarayan/cic2017dataset
 │   │
 │   └── TestData/
-│       └── Kaggle Test Data Link
+│       └── https://www.kaggle.com/datasets/kanushanarayan/testdata
 │
 ├── Model/
 │
 ├── Spectrogram-Dataset/
 │   │
 │   ├── BENIGN/
-│   │   └── Kaggle Dataset Link
+│   │   └── https://www.kaggle.com/datasets/kanushanarayan/benign
 │   │
 │   ├── BOT/
-│   │   └── Kaggle Dataset Link
+│   │   └── https://www.kaggle.com/datasets/kanushanarayan/bot-dataset
 │   │
 │   ├── DDOS/
-│   │   └── Kaggle Dataset Link
+│   │   └── https://www.kaggle.com/datasets/kanushanarayan/ddos-dataset
 │   │
 │   └── PortScan/
-│       └── Kaggle Dataset Link
+│       └── https://www.kaggle.com/datasets/kanushanarayan/portscan
 │
 ├── custom_button.py
 │
@@ -42,6 +42,4 @@ Spectrogram-IDS/
 ├── screens.docx/
 │   └── [Screen-related files]
 
-└── test/
-    └── [Test files]
   
